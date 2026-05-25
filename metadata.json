@@ -1,0 +1,6 @@
+{
+  "name": "Brahim Propiedades",
+  "description": "Luxurious property showcase and professional agent vitrine for Brahim Propiedades in Northern Morocco (Martil, M'diq, Fnideq, Cabo Negro). Connect directly via WhatsApp and socials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

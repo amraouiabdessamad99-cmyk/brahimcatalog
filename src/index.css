@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Premium Bento dark background palette using custom color codes */
+  --color-neutral-950: #0A1521; /* Bleu Marine Foncé - Main backgrounds */
+  --color-neutral-900: #162538; /* Bleu Nuit - Card default background */
+  --color-neutral-850: rgba(22, 37, 56, 0.45); /* Elegant glass overlay */
+  --color-neutral-800: #1c2a3d; /* Card lighter highlights */
+  --color-neutral-700: #CACCCD; /* Gris Clair - Lines, borders and dividers */
+  
+  /* Brand Luxury Bento Gold scale with specified golds & bronze */
+  --color-amber-500: #C58E49; /* Gold Principal - Logo and headings */
+  --color-amber-400: #E5B87B; /* Gold Clair - Effects and highlights */
+  --color-amber-600: #7C6650; /* Bronze - Shadows and secondary elements */
+  
+  /* Secondary functional text colors */
+  --color-neutral-200: #F4F3F2; /* Blanc Cassé - Primary high-contrast text */
+  --color-neutral-400: #919AA2; /* Gris Bleuté - Muted secondary text descriptions */
+  
+  /* Layout specifications matching theme */
+  --radius-xl: 24px; /* Default Bento radius */
+  --radius-lg: 16px; 
+  --radius-[24px]: 24px;
+  
+  /* Typographical alignments */
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Inter", "Helvetica Neue", "Arial", sans-serif;
+}
+
+/* Base resets & improvements */
+body {
+  background-color: #0A1521; /* Bleu Marine Foncé */
+  color: #F4F3F2; /* Blanc Cassé */
+  font-family: var(--font-sans);
+}
+
+/* Custom Bento Tag representation using new scale */
+.bento-tag {
+  display: inline-block;
+  padding: 6px 12px;
+  background: rgba(197, 142, 73, 0.1);
+  border: 1px solid rgba(197, 142, 73, 0.2);
+  color: #C58E49; /* Gold Principal */
+  border-radius: 8px;
+  margin: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.bento-tag:hover {
+  background: rgba(197, 142, 73, 0.18);
+  border-color: rgba(229, 184, 123, 0.4); /* Gold Clair */
+}
+
+/* Micro-shadow definitions for depth mapping */
+.bento-shadow {
+  box-shadow: 0 10px 30px -10px rgba(12, 21, 33, 0.9);
+}
+
+/* Custom fade scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A1521;
+}
+::-webkit-scrollbar-thumb {
+  background: #162538;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C58E49;
+}
